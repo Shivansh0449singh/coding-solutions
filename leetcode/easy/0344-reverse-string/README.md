@@ -39,18 +39,20 @@ Output: ["h","a","n","n","a","H"]
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 92.07%)  
-**Memory:** 47.6 MB (beats 85.66%)  
-**Submitted:** 2026-12-09T16:49:45.242Z  
+**Memory:** 47.5 MB (beats 92.61%)  
+**Submitted:** 2026-12-09T16:51:03.710Z  
 
 ```java
 class Solution {
     public void reverseString(char[] s) {
        int i=0; 
        int j=s.length-1;
-       for( i=0; i<s.length/2;i++){
+       while(i<=j){
         char temp=s[i];
-        s[i]=s[j-i];
-        s[j-i]=temp;
+        s[i]=s[j];
+        s[j]=temp;
+        i++;
+        j--;
        }
     }
 }
