@@ -40,14 +40,14 @@ Explanation: "leeto" did not occur in "leetcode", so we return -1.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.3 MB (beats 81.59%)  
-**Submitted:** 2026-12-11T10:12:02.726Z  
+**Memory:** 42.5 MB (beats 54.04%)  
+**Submitted:** 2026-12-11T10:12:41.116Z  
 
 ```java
 class Solution {
     public int strStr(String haystack, String needle) {
-    int index=haystack.indexOf(needle);
-    return index;
+    return haystack.indexOf(needle);
+    
     
     }
 }
