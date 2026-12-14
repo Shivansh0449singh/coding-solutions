@@ -1,29 +1,13 @@
 class Solution {
     public int firstUniqChar(String s) {
-      int index=-1;
-      int i=0;
-      int n=s.length();
-      while(i<n){
-        int j=0;
-        while(j<n){
-            if(s.charAt(i)==s.charAt(j)){
-                index++;
-            }
-            j++;
-            if(index>0){
-                break;
-            }
+        int [] freq=new int [26];
+        for(char c:s.toCharArray()){
+            freq[c-'a']++;
         }
-        if(index==0){
-            index=i;
-            return index;
-        }else{
-            i++;
-            index=-1;
-        }
-      }if (index== -1){
-        return index;
-      }
-      return index;
+        for(int i=0;i<s.length();i++){
+            if(freq[s.charAt(i)-'a']==1){
+                return i;
+            }
+        }return -1;
     }
 }
